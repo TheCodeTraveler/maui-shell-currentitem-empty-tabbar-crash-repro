@@ -18,5 +18,7 @@ A case exits with code 0 when it behaves as the table says, so CI is green only 
 
 To try another version: `dotnet run -c Release -p:MauiVersion=<version> -- bug`
 
+- Issue: https://github.com/dotnet/maui/issues/42450
+- CI run: https://github.com/TheCodeTraveler/maui-shell-currentitem-empty-tabbar-crash-repro/actions/runs/51824944858
 
 Drafted by Brandon's Claude (AI) on Brandon's behalf.
